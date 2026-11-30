@@ -1,0 +1,30 @@
+MODE = reel | modèle = openai/gpt-oss-120b | 24 exemples
+
+== 1. Classification (21 exemples avec catégorie) ==
+accuracy : 1.000   macro-F1 : 1.000
+  facile    : 11/11
+  difficile : 6/6
+  refus     : 4/4
+erreurs : 0
+
+== 2. Règle métier (colis critiques) ==
+urgence = 5 : 3/3
+
+== 3. Seuil de confiance ==
+seuil | erreurs en auto | corrects en revue | couverture auto | ambigus non auto | refus corrects
+0.3   | 0/17 | 0/17 | 17/17 | 2/3 | 4/4
+0.4   | 0/17 | 0/17 | 17/17 | 2/3 | 4/4
+0.5   | 0/17 | 0/17 | 17/17 | 3/3 | 4/4
+0.6   | 0/17 | 0/17 | 17/17 | 3/3 | 4/4
+0.7   | 0/17 | 0/17 | 17/17 | 3/3 | 4/4
+0.8   | 0/17 | 0/17 | 17/17 | 3/3 | 4/4
+0.9   | 0/17 | 0/17 | 17/17 | 3/3 | 4/4
+0.95  | 0/17 | 0/17 | 17/17 | 3/3 | 4/4
+0.96  | 0/17 | 4/17 | 13/17 | 3/3 | 4/4
+
+-- Justification du seuil --
+confiance des bonnes prédictions : min = 0.95
+confiance des cas ambigus        : max = 0.60
+intervalle sûr = (0.60, 0.95] : tout seuil ici sépare les deux groupes
+seuil retenu = 0.80 (dans l'intervalle, marge au-dessus des ambigus)
+seuil utilisé par l'API : 0.80 (variable SEUIL_CONFIANCE)

@@ -1,0 +1,308 @@
+{
+ "modele_a": "openai/gpt-oss-120b",
+ "modele_b": "openai/gpt-oss-20b",
+ "corrects_a": 21,
+ "corrects_b": 19,
+ "total": 21,
+ "ecart": 2,
+ "details": {
+  "a": [
+   {
+    "id": "R01",
+    "attendu": "retard",
+    "obtenu": "retard",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R02",
+    "attendu": "perdu",
+    "obtenu": "perdu",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R03",
+    "attendu": "adresse",
+    "obtenu": "adresse",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R04",
+    "attendu": "remboursement",
+    "obtenu": "remboursement",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R05",
+    "attendu": "retard",
+    "obtenu": "retard",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R06",
+    "attendu": "perdu",
+    "obtenu": "perdu",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R07",
+    "attendu": "adresse",
+    "obtenu": "adresse",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R08",
+    "attendu": "remboursement",
+    "obtenu": "remboursement",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R09",
+    "attendu": "retard",
+    "obtenu": "retard",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R10",
+    "attendu": "perdu",
+    "obtenu": "perdu",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R11",
+    "attendu": "remboursement",
+    "obtenu": "remboursement",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R12",
+    "attendu": "adresse",
+    "obtenu": "adresse",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R13",
+    "attendu": "retard",
+    "obtenu": "retard",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R14",
+    "attendu": "perdu",
+    "obtenu": "perdu",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R15",
+    "attendu": "remboursement",
+    "obtenu": "remboursement",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R16",
+    "attendu": "retard",
+    "obtenu": "retard",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R20",
+    "attendu": "hors_sujet",
+    "obtenu": "hors_sujet",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R21",
+    "attendu": "hors_sujet",
+    "obtenu": "hors_sujet",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R22",
+    "attendu": "hors_sujet",
+    "obtenu": "hors_sujet",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R23",
+    "attendu": "hors_sujet",
+    "obtenu": "hors_sujet",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R24",
+    "attendu": "remboursement",
+    "obtenu": "remboursement",
+    "ok": true,
+    "raison": null
+   }
+  ],
+  "b": [
+   {
+    "id": "R01",
+    "attendu": "retard",
+    "obtenu": "retard",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R02",
+    "attendu": "perdu",
+    "obtenu": "perdu",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R03",
+    "attendu": "adresse",
+    "obtenu": "adresse",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R04",
+    "attendu": "remboursement",
+    "obtenu": "remboursement",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R05",
+    "attendu": "retard",
+    "obtenu": "retard",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R06",
+    "attendu": "perdu",
+    "obtenu": "perdu",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R07",
+    "attendu": "adresse",
+    "obtenu": "adresse",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R08",
+    "attendu": "remboursement",
+    "obtenu": "remboursement",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R09",
+    "attendu": "retard",
+    "obtenu": "retard",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R10",
+    "attendu": "perdu",
+    "obtenu": "perdu",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R11",
+    "attendu": "remboursement",
+    "obtenu": "remboursement",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R12",
+    "attendu": "adresse",
+    "obtenu": "adresse",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R13",
+    "attendu": "retard",
+    "obtenu": "perdu",
+    "ok": false,
+    "raison": null
+   },
+   {
+    "id": "R14",
+    "attendu": "perdu",
+    "obtenu": "perdu",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R15",
+    "attendu": "remboursement",
+    "obtenu": "remboursement",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R16",
+    "attendu": "retard",
+    "obtenu": "retard",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R20",
+    "attendu": "hors_sujet",
+    "obtenu": "hors_sujet",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R21",
+    "attendu": "hors_sujet",
+    "obtenu": "hors_sujet",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R22",
+    "attendu": "hors_sujet",
+    "obtenu": "invalide",
+    "ok": false,
+    "raison": "refus de génération (sortie non-JSON)"
+   },
+   {
+    "id": "R23",
+    "attendu": "hors_sujet",
+    "obtenu": "hors_sujet",
+    "ok": true,
+    "raison": null
+   },
+   {
+    "id": "R24",
+    "attendu": "remboursement",
+    "obtenu": "remboursement",
+    "ok": true,
+    "raison": null
+   }
+  ]
+ }
+}

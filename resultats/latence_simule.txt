@@ -1,0 +1,6 @@
+MODE = simule | 20 appels réussis | 0 erreur(s) | NORME = min / médiane / max (guide)
+
+minimum : 4.7 ms
+médiane : 6.2 ms
+maximum : 9.2 ms
+moyenne : 6.5 ms

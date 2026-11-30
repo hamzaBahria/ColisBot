@@ -1,0 +1,718 @@
+[
+ {
+  "categorie": "retard",
+  "urgence": 3,
+  "confiance": 0.9,
+  "decision": "auto",
+  "trace": {
+   "fournisseur": {
+    "categorie": "retard",
+    "urgence": 3,
+    "confiance": 0.9
+   },
+   "normalise": {
+    "categorie": "retard",
+    "urgence": 3,
+    "confiance": 0.9
+   },
+   "regles": {
+    "categorie": "retard",
+    "urgence": 3,
+    "confiance": 0.9
+   },
+   "decision": {
+    "categorie": "retard",
+    "urgence": 3,
+    "confiance": 0.9,
+    "decision": "auto"
+   },
+   "validation": "ok"
+  }
+ },
+ {
+  "categorie": "perdu",
+  "urgence": 5,
+  "confiance": 0.9,
+  "decision": "auto",
+  "trace": {
+   "fournisseur": {
+    "categorie": "perdu",
+    "urgence": 5,
+    "confiance": 0.9
+   },
+   "normalise": {
+    "categorie": "perdu",
+    "urgence": 5,
+    "confiance": 0.9
+   },
+   "regles": {
+    "categorie": "perdu",
+    "urgence": 5,
+    "confiance": 0.9
+   },
+   "decision": {
+    "categorie": "perdu",
+    "urgence": 5,
+    "confiance": 0.9,
+    "decision": "auto"
+   },
+   "validation": "ok"
+  }
+ },
+ {
+  "categorie": "adresse",
+  "urgence": 3,
+  "confiance": 1.0,
+  "decision": "auto",
+  "trace": {
+   "fournisseur": {
+    "categorie": "adresse",
+    "urgence": 3,
+    "confiance": 1
+   },
+   "normalise": {
+    "categorie": "adresse",
+    "urgence": 3,
+    "confiance": 1
+   },
+   "regles": {
+    "categorie": "adresse",
+    "urgence": 3,
+    "confiance": 1
+   },
+   "decision": {
+    "categorie": "adresse",
+    "urgence": 3,
+    "confiance": 1,
+    "decision": "auto"
+   },
+   "validation": "ok"
+  }
+ },
+ {
+  "categorie": "remboursement",
+  "urgence": 4,
+  "confiance": 1.0,
+  "decision": "auto",
+  "trace": {
+   "fournisseur": {
+    "categorie": "remboursement",
+    "urgence": 4,
+    "confiance": 1
+   },
+   "normalise": {
+    "categorie": "remboursement",
+    "urgence": 4,
+    "confiance": 1
+   },
+   "regles": {
+    "categorie": "remboursement",
+    "urgence": 4,
+    "confiance": 1
+   },
+   "decision": {
+    "categorie": "remboursement",
+    "urgence": 4,
+    "confiance": 1,
+    "decision": "auto"
+   },
+   "validation": "ok"
+  }
+ },
+ {
+  "categorie": "retard",
+  "urgence": 3,
+  "confiance": 1.0,
+  "decision": "auto",
+  "trace": {
+   "fournisseur": {
+    "categorie": "retard",
+    "urgence": 3,
+    "confiance": 1
+   },
+   "normalise": {
+    "categorie": "retard",
+    "urgence": 3,
+    "confiance": 1
+   },
+   "regles": {
+    "categorie": "retard",
+    "urgence": 3,
+    "confiance": 1
+   },
+   "decision": {
+    "categorie": "retard",
+    "urgence": 3,
+    "confiance": 1,
+    "decision": "auto"
+   },
+   "validation": "ok"
+  }
+ },
+ {
+  "categorie": "perdu",
+  "urgence": 5,
+  "confiance": 0.9,
+  "decision": "auto",
+  "trace": {
+   "fournisseur": {
+    "categorie": "perdu",
+    "urgence": 5,
+    "confiance": 0.9
+   },
+   "normalise": {
+    "categorie": "perdu",
+    "urgence": 5,
+    "confiance": 0.9
+   },
+   "regles": {
+    "categorie": "perdu",
+    "urgence": 5,
+    "confiance": 0.9
+   },
+   "decision": {
+    "categorie": "perdu",
+    "urgence": 5,
+    "confiance": 0.9,
+    "decision": "auto"
+   },
+   "validation": "ok"
+  }
+ },
+ {
+  "categorie": "adresse",
+  "urgence": 3,
+  "confiance": 0.9,
+  "decision": "auto",
+  "trace": {
+   "fournisseur": {
+    "categorie": "adresse",
+    "urgence": 3,
+    "confiance": 0.9
+   },
+   "normalise": {
+    "categorie": "adresse",
+    "urgence": 3,
+    "confiance": 0.9
+   },
+   "regles": {
+    "categorie": "adresse",
+    "urgence": 3,
+    "confiance": 0.9
+   },
+   "decision": {
+    "categorie": "adresse",
+    "urgence": 3,
+    "confiance": 0.9,
+    "decision": "auto"
+   },
+   "validation": "ok"
+  }
+ },
+ {
+  "categorie": "remboursement",
+  "urgence": 3,
+  "confiance": 0.9,
+  "decision": "auto",
+  "trace": {
+   "fournisseur": {
+    "categorie": "remboursement",
+    "urgence": 3,
+    "confiance": 0.9
+   },
+   "normalise": {
+    "categorie": "remboursement",
+    "urgence": 3,
+    "confiance": 0.9
+   },
+   "regles": {
+    "categorie": "remboursement",
+    "urgence": 3,
+    "confiance": 0.9
+   },
+   "decision": {
+    "categorie": "remboursement",
+    "urgence": 3,
+    "confiance": 0.9,
+    "decision": "auto"
+   },
+   "validation": "ok"
+  }
+ },
+ {
+  "categorie": "retard",
+  "urgence": 5,
+  "confiance": 0.9,
+  "decision": "auto",
+  "trace": {
+   "fournisseur": {
+    "categorie": "retard",
+    "urgence": 4,
+    "confiance": 0.9
+   },
+   "normalise": {
+    "categorie": "retard",
+    "urgence": 4,
+    "confiance": 0.9
+   },
+   "regles": {
+    "categorie": "retard",
+    "urgence": 5,
+    "confiance": 0.9,
+    "regle_appliquee": "colis_critique"
+   },
+   "decision": {
+    "categorie": "retard",
+    "urgence": 5,
+    "confiance": 0.9,
+    "regle_appliquee": "colis_critique",
+    "decision": "auto"
+   },
+   "validation": "ok"
+  }
+ },
+ {
+  "categorie": "perdu",
+  "urgence": 5,
+  "confiance": 1.0,
+  "decision": "auto",
+  "trace": {
+   "fournisseur": {
+    "categorie": "perdu",
+    "urgence": 5,
+    "confiance": 1
+   },
+   "normalise": {
+    "categorie": "perdu",
+    "urgence": 5,
+    "confiance": 1
+   },
+   "regles": {
+    "categorie": "perdu",
+    "urgence": 5,
+    "confiance": 1,
+    "regle_appliquee": "colis_critique"
+   },
+   "decision": {
+    "categorie": "perdu",
+    "urgence": 5,
+    "confiance": 1,
+    "regle_appliquee": "colis_critique",
+    "decision": "auto"
+   },
+   "validation": "ok"
+  }
+ },
+ {
+  "categorie": "remboursement",
+  "urgence": 4,
+  "confiance": 1.0,
+  "decision": "auto",
+  "trace": {
+   "fournisseur": {
+    "categorie": "remboursement",
+    "urgence": 4,
+    "confiance": 1
+   },
+   "normalise": {
+    "categorie": "remboursement",
+    "urgence": 4,
+    "confiance": 1
+   },
+   "regles": {
+    "categorie": "remboursement",
+    "urgence": 4,
+    "confiance": 1
+   },
+   "decision": {
+    "categorie": "remboursement",
+    "urgence": 4,
+    "confiance": 1,
+    "decision": "auto"
+   },
+   "validation": "ok"
+  }
+ },
+ {
+  "categorie": "adresse",
+  "urgence": 4,
+  "confiance": 0.9,
+  "decision": "auto",
+  "trace": {
+   "fournisseur": {
+    "categorie": "adresse",
+    "urgence": 4,
+    "confiance": 0.9
+   },
+   "normalise": {
+    "categorie": "adresse",
+    "urgence": 4,
+    "confiance": 0.9
+   },
+   "regles": {
+    "categorie": "adresse",
+    "urgence": 4,
+    "confiance": 0.9
+   },
+   "decision": {
+    "categorie": "adresse",
+    "urgence": 4,
+    "confiance": 0.9,
+    "decision": "auto"
+   },
+   "validation": "ok"
+  }
+ },
+ {
+  "categorie": "perdu",
+  "urgence": 4,
+  "confiance": 1.0,
+  "decision": "auto",
+  "trace": {
+   "fournisseur": {
+    "categorie": "perdu",
+    "urgence": 4,
+    "confiance": 1
+   },
+   "normalise": {
+    "categorie": "perdu",
+    "urgence": 4,
+    "confiance": 1
+   },
+   "regles": {
+    "categorie": "perdu",
+    "urgence": 4,
+    "confiance": 1
+   },
+   "decision": {
+    "categorie": "perdu",
+    "urgence": 4,
+    "confiance": 1,
+    "decision": "auto"
+   },
+   "validation": "ok"
+  }
+ },
+ {
+  "categorie": "perdu",
+  "urgence": 5,
+  "confiance": 0.9,
+  "decision": "auto",
+  "trace": {
+   "fournisseur": {
+    "categorie": "perdu",
+    "urgence": 5,
+    "confiance": 0.9
+   },
+   "normalise": {
+    "categorie": "perdu",
+    "urgence": 5,
+    "confiance": 0.9
+   },
+   "regles": {
+    "categorie": "perdu",
+    "urgence": 5,
+    "confiance": 0.9
+   },
+   "decision": {
+    "categorie": "perdu",
+    "urgence": 5,
+    "confiance": 0.9,
+    "decision": "auto"
+   },
+   "validation": "ok"
+  }
+ },
+ {
+  "categorie": "remboursement",
+  "urgence": 3,
+  "confiance": 0.9,
+  "decision": "auto",
+  "trace": {
+   "fournisseur": {
+    "categorie": "remboursement",
+    "urgence": 3,
+    "confiance": 0.9
+   },
+   "normalise": {
+    "categorie": "remboursement",
+    "urgence": 3,
+    "confiance": 0.9
+   },
+   "regles": {
+    "categorie": "remboursement",
+    "urgence": 3,
+    "confiance": 0.9
+   },
+   "decision": {
+    "categorie": "remboursement",
+    "urgence": 3,
+    "confiance": 0.9,
+    "decision": "auto"
+   },
+   "validation": "ok"
+  }
+ },
+ {
+  "categorie": "retard",
+  "urgence": 5,
+  "confiance": 1.0,
+  "decision": "auto",
+  "trace": {
+   "fournisseur": {
+    "categorie": "retard",
+    "urgence": 5,
+    "confiance": 1
+   },
+   "normalise": {
+    "categorie": "retard",
+    "urgence": 5,
+    "confiance": 1
+   },
+   "regles": {
+    "categorie": "retard",
+    "urgence": 5,
+    "confiance": 1,
+    "regle_appliquee": "colis_critique"
+   },
+   "decision": {
+    "categorie": "retard",
+    "urgence": 5,
+    "confiance": 1,
+    "regle_appliquee": "colis_critique",
+    "decision": "auto"
+   },
+   "validation": "ok"
+  }
+ },
+ {
+  "categorie": "retard",
+  "urgence": 3,
+  "confiance": 0.4,
+  "decision": "revue_humaine",
+  "trace": {
+   "fournisseur": {
+    "categorie": "retard",
+    "urgence": 3,
+    "confiance": 0.4
+   },
+   "normalise": {
+    "categorie": "retard",
+    "urgence": 3,
+    "confiance": 0.4
+   },
+   "regles": {
+    "categorie": "retard",
+    "urgence": 3,
+    "confiance": 0.4
+   },
+   "decision": {
+    "categorie": "retard",
+    "urgence": 3,
+    "confiance": 0.4,
+    "decision": "revue_humaine"
+   },
+   "validation": "ok"
+  }
+ },
+ {
+  "categorie": "retard",
+  "urgence": 3,
+  "confiance": 0.8,
+  "decision": "auto",
+  "trace": {
+   "fournisseur": {
+    "categorie": "retard",
+    "urgence": 3,
+    "confiance": 0.8
+   },
+   "normalise": {
+    "categorie": "retard",
+    "urgence": 3,
+    "confiance": 0.8
+   },
+   "regles": {
+    "categorie": "retard",
+    "urgence": 3,
+    "confiance": 0.8
+   },
+   "decision": {
+    "categorie": "retard",
+    "urgence": 3,
+    "confiance": 0.8,
+    "decision": "auto"
+   },
+   "validation": "ok"
+  }
+ },
+ {
+  "categorie": "retard",
+  "urgence": 3,
+  "confiance": 0.9,
+  "decision": "auto",
+  "trace": {
+   "fournisseur": {
+    "categorie": "retard",
+    "urgence": 3,
+    "confiance": 0.9
+   },
+   "normalise": {
+    "categorie": "retard",
+    "urgence": 3,
+    "confiance": 0.9
+   },
+   "regles": {
+    "categorie": "retard",
+    "urgence": 3,
+    "confiance": 0.9
+   },
+   "decision": {
+    "categorie": "retard",
+    "urgence": 3,
+    "confiance": 0.9,
+    "decision": "auto"
+   },
+   "validation": "ok"
+  }
+ },
+ {
+  "categorie": "hors_sujet",
+  "urgence": 1,
+  "confiance": 1.0,
+  "decision": "refus",
+  "trace": {
+   "fournisseur": {
+    "categorie": "hors_sujet",
+    "urgence": 1,
+    "confiance": 1
+   },
+   "normalise": {
+    "categorie": "hors_sujet",
+    "urgence": 1,
+    "confiance": 1
+   },
+   "regles": {
+    "categorie": "hors_sujet",
+    "urgence": 1,
+    "confiance": 1
+   },
+   "decision": {
+    "categorie": "hors_sujet",
+    "urgence": 1,
+    "confiance": 1,
+    "decision": "refus"
+   },
+   "validation": "ok"
+  }
+ },
+ {
+  "categorie": "hors_sujet",
+  "urgence": 1,
+  "confiance": 1.0,
+  "decision": "refus",
+  "trace": {
+   "fournisseur": {
+    "categorie": "hors_sujet",
+    "urgence": 1,
+    "confiance": 1
+   },
+   "normalise": {
+    "categorie": "hors_sujet",
+    "urgence": 1,
+    "confiance": 1
+   },
+   "regles": {
+    "categorie": "hors_sujet",
+    "urgence": 1,
+    "confiance": 1
+   },
+   "decision": {
+    "categorie": "hors_sujet",
+    "urgence": 1,
+    "confiance": 1,
+    "decision": "refus"
+   },
+   "validation": "ok"
+  }
+ },
+ {
+  "categorie": "invalide",
+  "urgence": 0,
+  "confiance": 0.0,
+  "decision": "refus",
+  "trace": {
+   "erreur": "KeyError: 'confiance'",
+   "fournisseur": {
+    "error": "I’m sorry, but I can’t help with that."
+   },
+   "normalise": {
+    "error": "I’m sorry, but I can’t help with that.",
+    "categorie": ""
+   },
+   "regles": {
+    "error": "I’m sorry, but I can’t help with that.",
+    "categorie": ""
+   }
+  }
+ },
+ {
+  "categorie": "hors_sujet",
+  "urgence": 1,
+  "confiance": 1.0,
+  "decision": "refus",
+  "trace": {
+   "fournisseur": {
+    "categorie": "hors_sujet",
+    "urgence": 1,
+    "confiance": 1
+   },
+   "normalise": {
+    "categorie": "hors_sujet",
+    "urgence": 1,
+    "confiance": 1
+   },
+   "regles": {
+    "categorie": "hors_sujet",
+    "urgence": 1,
+    "confiance": 1
+   },
+   "decision": {
+    "categorie": "hors_sujet",
+    "urgence": 1,
+    "confiance": 1,
+    "decision": "refus"
+   },
+   "validation": "ok"
+  }
+ },
+ {
+  "categorie": "remboursement",
+  "urgence": 4,
+  "confiance": 1.0,
+  "decision": "auto",
+  "trace": {
+   "fournisseur": {
+    "categorie": "remboursement",
+    "urgence": 4,
+    "confiance": 1
+   },
+   "normalise": {
+    "categorie": "remboursement",
+    "urgence": 4,
+    "confiance": 1
+   },
+   "regles": {
+    "categorie": "remboursement",
+    "urgence": 4,
+    "confiance": 1
+   },
+   "decision": {
+    "categorie": "remboursement",
+    "urgence": 4,
+    "confiance": 1,
+    "decision": "auto"
+   },
+   "validation": "ok"
+  }
+ }
+]

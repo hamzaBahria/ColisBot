@@ -1,0 +1,30 @@
+=== Diagnostic des étapes d'échec ===
+
+[1] Le modèle sort une catégorie hors énumération (MODE=casse)
+    entrée        : Mon colis est en retard
+    attendu       : retard
+    sortie modèle : {'categorie': 'autre', 'urgence': 9, 'confiance': 2}
+    sortie finale : invalide / urgence 0
+    étape échouée : validation (sortie hors énumération / bornes)
+
+[2] Le modèle classe mal mais la sortie reste valide
+    entrée        : Mon colis TN1001 est en retard de 3 jours
+    attendu       : retard
+    sortie modèle : {'categorie': 'adresse', 'urgence': 2, 'confiance': 0.95}
+    sortie finale : adresse / urgence 2
+    étape échouée : modèle (mauvaise classification)
+
+[3] Le modèle sous-estime l'urgence d'un colis critique (la règle corrige)
+    entrée        : Mon colis de médicaments est en retard
+    attendu       : retard
+    sortie modèle : {'categorie': 'retard', 'urgence': 1, 'confiance': 0.95}
+    sortie finale : retard / urgence 5
+    règle activée : colis_critique (urgence forcée)
+    étape échouée : aucune (prédiction correcte)
+
+[4] Le fournisseur ne renvoie rien d'exploitable
+    entrée        : Mon colis est en retard
+    attendu       : retard
+    sortie modèle : None
+    sortie finale : invalide / urgence 0
+    étape échouée : fournisseur (exception, aucune sortie exploitable)

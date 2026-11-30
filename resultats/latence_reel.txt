@@ -1,0 +1,6 @@
+MODE = reel | 20 appels réussis | 0 erreur(s) | NORME = min / médiane / max (guide)
+
+minimum : 338.3 ms
+médiane : 477.4 ms
+maximum : 1504.8 ms
+moyenne : 587.7 ms
